@@ -4,9 +4,12 @@
   "private": true,
   "homepage": "https://ashishumrey009.github.io/",
   "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^13.5.0",
+    "cobe": "^2.0.1",
     "gh-pages": "^6.3.0",
     "lucide-react": "^0.263.1",
     "motion": "^13.2.0",

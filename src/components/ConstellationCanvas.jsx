@@ -49,10 +49,10 @@ const ConstellationCanvas = () => {
       
       position() {
         // Bounce off walls
-        if(this.x + this.velocityX > width && this.velocityX > 0 || this.x + this.velocityX < 0 && this.velocityX < 0) {
+        if ((this.x + this.velocityX > width && this.velocityX > 0) || (this.x + this.velocityX < 0 && this.velocityX < 0)) {
             this.velocityX *= -1;
         }
-        if(this.y + this.velocityY > height && this.velocityY > 0 || this.y + this.velocityY < 0 && this.velocityY < 0) {
+        if ((this.y + this.velocityY > height && this.velocityY > 0) || (this.y + this.velocityY < 0 && this.velocityY < 0)) {
             this.velocityY *= -1;
         }
         this.x += this.velocityX;
